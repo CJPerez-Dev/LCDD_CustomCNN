@@ -1,0 +1,43 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Training outputs (generated locally — do not commit)
+run_artifacts/
+figures_report/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.pkl
+
+# Figures and reports
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.svg
+
+# Data (download LUNA16 separately; mapping file is auto-fetched on first run)
+lidc_malignancy_mapping.csv
+data/
+luna16/
+
+# Logs and local scratch
+*.log
+lcd_run_stdout.txt
+lcd_run_stderr.txt
+Untitled
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

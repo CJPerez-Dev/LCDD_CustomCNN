@@ -1,0 +1,17 @@
+# Pinned versions aligned with requirements-gpu.txt (May 2026).
+# CPU-only — no NVIDIA GPU required.
+#
+# Install: pip install -r requirements-cpu.txt
+#
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+kagglehub==1.0.1
+matplotlib==3.10.9
+numpy==2.4.4
+pandas==3.0.2
+pillow==12.2.0
+scikit-learn==1.8.0
+simpleitk==2.5.4
+torch==2.11.0+cpu
+torchvision==0.26.0+cpu
+tqdm==4.67.3
